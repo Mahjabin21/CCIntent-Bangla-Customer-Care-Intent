@@ -1,0 +1,6 @@
+﻿pattern,sentences
+spoken 11-digit 01X phone pattern,13
+spoken digit run >= 10,50
+spoken digit run >= 6 (OTP/account-like),374
+full personal name ('আমি কি <name> এর সাথে কথা বলছি'),41
+written digits (0-9 / ০-৯),0

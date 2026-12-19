@@ -1,0 +1,5 @@
+style,n,SVM macro-F1,XLM-R macro-F1
+agent_bn,36.0,86.9,94.6
+banglish,36.0,4.8,52.5
+code_mixed,36.0,23.3,71.0
+colloquial_bn,72.0,79.5,75.3

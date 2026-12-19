@@ -1,0 +1,53 @@
+{
+ "per_writer_xlmr_acc_range": [
+  40.0,
+  80.0
+ ],
+ "per_writer_svm_acc_range": [
+  5.0,
+  70.0
+ ],
+ "H_per_class_f1_xlmr": {
+  "mobile_money": 62.4,
+  "bank_service": 66.7,
+  "telecom_sim_pack": 65.9,
+  "security_otp": 82.1,
+  "complaint_helpline": 61.1,
+  "generic_dialogue": 60.0
+ },
+ "H_per_class_f1_svm": {
+  "mobile_money": 51.9,
+  "bank_service": 55.7,
+  "telecom_sim_pack": 51.2,
+  "security_otp": 38.2,
+  "complaint_helpline": 35.4,
+  "generic_dialogue": 29.6
+ },
+ "H_label_counts": {
+  "complaint_helpline": 58,
+  "bank_service": 56,
+  "telecom_sim_pack": 55,
+  "mobile_money": 53,
+  "security_otp": 49,
+  "generic_dialogue": 35
+ },
+ "H_repeated_texts": 27,
+ "script_share_pct": {
+  "train": {
+   "bangla": 70.9,
+   "mixed": 29.1
+  },
+  "H": {
+   "latin": 42.2,
+   "bangla": 39.5,
+   "mixed": 18.3
+  },
+  "S": {
+   "bangla": 60.0,
+   "latin": 20.0,
+   "mixed": 20.0
+  }
+ },
+ "train_latin_only_sentences": 0,
+ "hub_model_note": "Hub weights = seed-42 XLM-R; 87.15 macro-F1 on the original test text, 83.90 on the public masked test file (88 of 406 sentences contain <NAME>/<NUM> placeholders)."
+}

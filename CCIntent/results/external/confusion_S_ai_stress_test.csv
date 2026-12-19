@@ -1,0 +1,16 @@
+svm: gold \ predicted,mobile_money,bank_service,telecom_sim_pack,security_otp,complaint_helpline,generic_dialogue
+mobile_money,16,2,0,0,0,12
+bank_service,1,16,0,1,0,12
+telecom_sim_pack,4,1,15,0,0,10
+security_otp,1,0,1,15,0,13
+complaint_helpline,0,0,2,1,15,12
+generic_dialogue,0,0,0,1,2,27
+
+xlmr: gold \ predicted,mobile_money,bank_service,telecom_sim_pack,security_otp,complaint_helpline,generic_dialogue
+mobile_money,17,13,0,0,0,0
+bank_service,2,27,0,0,1,0
+telecom_sim_pack,8,2,15,3,0,2
+security_otp,3,2,1,24,0,0
+complaint_helpline,1,0,0,0,26,3
+generic_dialogue,0,0,0,1,4,25
+

@@ -1,0 +1,5 @@
+set,model,n,units,accuracy,macro-F1,95% CI
+H human,char SVM,306,15,40.52,43.67,[34.3 51.1]
+H human,XLM-R,306,15,66.34,66.37,[59.7 72.6]
+S AI-written,char SVM,180,180,57.78,60.37,[52.6 67.1]
+S AI-written,XLM-R,180,180,74.44,74.21,[67.4 80.2]

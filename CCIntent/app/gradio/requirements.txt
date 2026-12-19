@@ -1,0 +1,7 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+scikit-learn==1.6.1
+transformers==5.25.0
+torch  # CPU build, enough for this app
+pandas
+numpy
+huggingface_hub

@@ -1,0 +1,57 @@
+{
+ "label_status_H": "draft (writer labels only)",
+ "n_H": 306,
+ "writers_H": 15,
+ "n_S": 180,
+ "near_copies_excluded": {
+  "H": 0,
+  "S": 0
+ },
+ "reference_v2_test": {
+  "svm": 90.23,
+  "xlmr_masked_public_file": 83.9
+ },
+ "confidence_routing_H": {
+  "threshold": 0.6,
+  "forwarded_pct": 19.3,
+  "accuracy_on_rest_pct": 72.5
+ },
+ "main": [
+  {
+   "set": "H human",
+   "model": "char SVM",
+   "n": "306",
+   "units": "15",
+   "accuracy": "40.52",
+   "macro-F1": "43.67",
+   "95% CI": "[34.3 51.1]"
+  },
+  {
+   "set": "H human",
+   "model": "XLM-R",
+   "n": "306",
+   "units": "15",
+   "accuracy": "66.34",
+   "macro-F1": "66.37",
+   "95% CI": "[59.7 72.6]"
+  },
+  {
+   "set": "S AI-written",
+   "model": "char SVM",
+   "n": "180",
+   "units": "180",
+   "accuracy": "57.78",
+   "macro-F1": "60.37",
+   "95% CI": "[52.6 67.1]"
+  },
+  {
+   "set": "S AI-written",
+   "model": "XLM-R",
+   "n": "180",
+   "units": "180",
+   "accuracy": "74.44",
+   "macro-F1": "74.21",
+   "95% CI": "[67.4 80.2]"
+  }
+ ]
+}

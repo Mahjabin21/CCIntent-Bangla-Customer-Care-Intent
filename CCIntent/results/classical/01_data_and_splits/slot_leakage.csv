@@ -1,0 +1,3 @@
+﻿split,test,test sharing a v2 core template with train,test sharing a v3 slot template with train,validation sharing a v3 slot template with train
+v1 split,398,353,380,394
+v2 frozen split,406,0,120,155

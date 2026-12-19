@@ -1,0 +1,3 @@
+﻿grouping,multi-sentence templates,sentences inside them,final groups,largest group,mixed-label groups
+v1: doc + exact template,89,714,1980,67,44
+v2: doc + core template,404,2467,542,90,79

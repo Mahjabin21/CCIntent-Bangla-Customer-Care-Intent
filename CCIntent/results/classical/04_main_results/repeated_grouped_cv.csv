@@ -1,0 +1,13 @@
+﻿grouping,model,macro-F1 mean,std,min,max,% folds >= frozen-split 90.23
+Random (stratified),Selected,94.14,0.95,92.41,95.88,100
+Random (stratified),Runner-up,93.98,0.92,92.38,96.05,100
+Random (stratified),BoW baseline,93.55,1.14,91.15,95.53,100
+v1: doc + exact template,Selected,93.7,1.25,90.89,95.98,100
+v1: doc + exact template,Runner-up,93.5,1.5,88.93,96.48,96
+v1: doc + exact template,BoW baseline,93.25,1.64,88.85,96.52,96
+v2: doc + core template,Selected,82.8,6.99,67.02,93.02,16
+v2: doc + core template,Runner-up,80.89,6.33,66.05,91.44,4
+v2: doc + core template,BoW baseline,76.15,5.07,65.07,84.07,0
+v3: doc + slot template,Selected,78.75,6.86,65.09,96.13,4
+v3: doc + slot template,Runner-up,76.56,7.1,63.26,94.5,4
+v3: doc + slot template,BoW baseline,71.05,7.2,60.08,88.73,0

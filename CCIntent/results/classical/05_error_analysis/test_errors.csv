@@ -1,0 +1,40 @@
+﻿sentence_id,sentence,label,predicted
+S0096,"জানানোর জন্য ধন্যবাদ, আপনি কি অনলাইন ব্যাংকিং পাসওয়ার্ড ভুলে গেছেন?",security_otp,bank_service
+S0219,"জানানোর জন্য ধন্যবাদ, বাংলালিংক সেবা ব্যবহার করার আগে অ্যাপটি আপডেট করে নিন।",telecom_sim_pack,generic_dialogue
+S0372,"ধন্যবাদ, আপনি কি ই মেইল থেকে আমাদের সাথে যোগাযোগ করছেন?",generic_dialogue,complaint_helpline
+S0382,"দুঃখিত, সাহায্য করতে পেরে ভালো লাগছে!",generic_dialogue,complaint_helpline
+S0476,"বুঝতে পারছি, আপনার প্যাক কেনার পরে কি কনফার্মেশন এসএমএস এসেছে?",generic_dialogue,telecom_sim_pack
+S0480,"দুঃখিত, আপনি কি অপ্রয়োজনীয় সাবস্ক্রিপশন বন্ধ করতে চান?",telecom_sim_pack,generic_dialogue
+S0569,"বুঝতে পারছি, আপনি কি অনলাইন ব্যাংকিং পাসওয়ার্ড ভুলে গেছেন?",security_otp,bank_service
+S0646,"চিন্তা করবেন না, আপনি কি অনলাইন ব্যাংকিং পাসওয়ার্ড ভুলে গেছেন?",security_otp,bank_service
+S0707,"ঠিক আছে, আপনি কি অনলাইন ব্যাংকিং পাসওয়ার্ড ভুলে গেছেন?",security_otp,bank_service
+S0809,আপনি কি ই মেইল থেকে আমাদের সাথে যোগাযোগ করছেন?,generic_dialogue,complaint_helpline
+S1153,"যদি রসিদে নম্বর ভুল থাকে, তাহলে এজেন্ট পয়েন্টে দ্রুত যোগাযোগ করলে সমাধান সহজ হয়।",mobile_money,generic_dialogue
+S1158,"দুঃখিত, আপনি কি নমিনি তথ্য আপডেট করতে চান?",bank_service,generic_dialogue
+S1218,"চিন্তা করবেন না, বাংলালিংক সেবা ব্যবহার করার আগে অ্যাপটি আপডেট করে নিন।",telecom_sim_pack,generic_dialogue
+S1277,সাহায্য করতে পেরে ভালো লাগছে!,generic_dialogue,complaint_helpline
+S1289,আপনি কি নমিনি তথ্য আপডেট করতে চান?,bank_service,generic_dialogue
+S1316,"ঠিক আছে, সাহায্য করতে পেরে ভালো লাগছে!",generic_dialogue,complaint_helpline
+S1404,"জানানোর জন্য ধন্যবাদ, আপনি কি অপ্রয়োজনীয় সাবস্ক্রিপশন বন্ধ করতে চান?",telecom_sim_pack,generic_dialogue
+S1545,"দুঃখিত, আপনি কি অনলাইন ব্যাংকিং পাসওয়ার্ড ভুলে গেছেন?",security_otp,bank_service
+S1556,"ঠিক আছে, অভিযোগ জমা দেওয়ার পরে সাধারণত যাচাই দল তথ্য মিলিয়ে দেখে।",complaint_helpline,generic_dialogue
+S1621,"ঠিক আছে, আপনি কি অপ্রয়োজনীয় সাবস্ক্রিপশন বন্ধ করতে চান?",telecom_sim_pack,generic_dialogue
+S1667,"আপনার তথ্যের জন্য ধন্যবাদ, সাহায্য করতে পেরে ভালো লাগছে!",generic_dialogue,complaint_helpline
+S1719,"বুঝতে পারছি, আপনি কি অপ্রয়োজনীয় সাবস্ক্রিপশন বন্ধ করতে চান?",telecom_sim_pack,generic_dialogue
+S1781,"জানানোর জন্য ধন্যবাদ, অভিযোগ জমা দেওয়ার পরে সাধারণত যাচাই দল তথ্য মিলিয়ে দেখে।",complaint_helpline,generic_dialogue
+S1870,"আপনার তথ্যের জন্য ধন্যবাদ, অভিযোগ জমা দেওয়ার পরে সাধারণত যাচাই দল তথ্য মিলিয়ে দেখে।",complaint_helpline,generic_dialogue
+S1935,বাংলালিংক সেবা ব্যবহার করার আগে অ্যাপটি আপডেট করে নিন।,telecom_sim_pack,generic_dialogue
+S1939,আপনি কি অপ্রয়োজনীয় সাবস্ক্রিপশন বন্ধ করতে চান?,telecom_sim_pack,generic_dialogue
+S1967,"বুঝতে পারছি, সাহায্য করতে পেরে ভালো লাগছে!",generic_dialogue,complaint_helpline
+S1970,"চিন্তা করবেন না, আপনি কি অপ্রয়োজনীয় সাবস্ক্রিপশন বন্ধ করতে চান?",telecom_sim_pack,generic_dialogue
+S1983,"ধন্যবাদ, সাহায্য করতে পেরে ভালো লাগছে!",generic_dialogue,complaint_helpline
+S2017,আপনি না জানলে আনুমানিক সময়ও বলতে পারেন।,generic_dialogue,complaint_helpline
+S2103,"বুঝতে পারছি, আপনি কি বাংলা ভাষায় সাপোর্ট নিতে স্বচ্ছন্দ?",complaint_helpline,generic_dialogue
+S2140,"আপনার তথ্যের জন্য ধন্যবাদ, আপনি কি অনলাইন ব্যাংকিং পাসওয়ার্ড ভুলে গেছেন?",security_otp,bank_service
+S2247,"ধন্যবাদ, বাংলালিংক সেবা ব্যবহার করার আগে অ্যাপটি আপডেট করে নিন।",telecom_sim_pack,generic_dialogue
+S2280,"ধন্যবাদ, আপনি কি অপ্রয়োজনীয় সাবস্ক্রিপশন বন্ধ করতে চান?",telecom_sim_pack,generic_dialogue
+S2347,"দুঃখিত, অভিযোগ জমা দেওয়ার পরে সাধারণত যাচাই দল তথ্য মিলিয়ে দেখে।",complaint_helpline,generic_dialogue
+S2409,আপনি কি অনলাইন ব্যাংকিং পাসওয়ার্ড ভুলে গেছেন?,security_otp,bank_service
+S2491,"ধন্যবাদ, অভিযোগ জমা দেওয়ার পরে সাধারণত যাচাই দল তথ্য মিলিয়ে দেখে।",complaint_helpline,generic_dialogue
+S2609,"চিন্তা করবেন না, আপনি কি ই মেইল থেকে আমাদের সাথে যোগাযোগ করছেন?",generic_dialogue,complaint_helpline
+S2660,"জানানোর জন্য ধন্যবাদ, আপনি কি বাংলা ভাষায় সাপোর্ট নিতে স্বচ্ছন্দ?",complaint_helpline,generic_dialogue

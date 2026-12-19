@@ -1,0 +1,181 @@
+﻿test_id,intended_label,role,style,text
+AI001,mobile_money,customer,colloquial_bn,"ভাই, ভুল করে অন্য একটা নাম্বারে বিকাশে তিন হাজার টাকা চলে গেছে, কিভাবে ফেরত পাবো?"
+AI002,mobile_money,customer,colloquial_bn,"নগদ থেকে ক্যাশ আউট করলাম কিন্তু এজেন্ট বলছে টাকা পায়নি, এখন কি করবো?"
+AI003,mobile_money,customer,colloquial_bn,"রকেটে টাকা পাঠাইছি দুই ঘণ্টা হয়ে গেল, এখনো ওপাশে যায়নি।"
+AI004,mobile_money,customer,colloquial_bn,বিকাশে আজকের সেন্ড মানির লিমিট কত জানতে চাই।
+AI005,mobile_money,customer,colloquial_bn,"আমার নগদ ওয়ালেটে ব্যালেন্স কম দেখাচ্ছে, কাল রাতে তো বেশি ছিল।"
+AI006,mobile_money,customer,colloquial_bn,এজেন্ট পয়েন্ট থেকে ক্যাশ ইন করেছি কিন্তু মেসেজ আসে নাই।
+AI007,mobile_money,customer,colloquial_bn,"বিকাশ থেকে বিদ্যুৎ বিল দিছি, টাকা কেটেছে কিন্তু বিল পরিশোধ দেখাচ্ছে না।"
+AI008,mobile_money,customer,colloquial_bn,"আমি নগদে নতুন অ্যাকাউন্ট খুলতে চাই, কি কি লাগবে?"
+AI009,mobile_money,customer,colloquial_bn,রকেট থেকে বিকাশে কি সরাসরি টাকা পাঠানো যায়?
+AI010,mobile_money,customer,colloquial_bn,মার্চেন্ট পেমেন্ট করার সময় বারবার ট্রানজ্যাকশন ফেইল দেখাচ্ছে।
+AI011,mobile_money,customer,colloquial_bn,বিকাশে ক্যাশ আউট চার্জ এত বেশি কেন কাটলো বুঝলাম না।
+AI012,mobile_money,customer,colloquial_bn,আমার আম্মুর বিকাশে টাকা পাঠাতে গেলে বলছে রিসিভার অ্যাকাউন্ট নাই।
+AI013,mobile_money,agent,agent_bn,"আপনার পাঠানো টাকা প্রাপকের নগদ ওয়ালেটে পৌঁছেছে, তিনি এখন ক্যাশ আউট করতে পারবেন।"
+AI014,mobile_money,agent,agent_bn,ভুল নম্বরে পাঠানো টাকা ফেরত পেতে ট্রানজ্যাকশন আইডি ও সময়টা আমাদের জানান।
+AI015,mobile_money,agent,agent_bn,ক্যাশ ইন সম্পন্ন হলে ওয়ালেটের ব্যালেন্স সাধারণত সঙ্গে সঙ্গে আপডেট হয়।
+AI016,mobile_money,agent,agent_bn,মাসিক সেন্ড মানির সীমা পার হয়ে গেলে নতুন মাস শুরু হওয়া পর্যন্ত অপেক্ষা করতে হবে।
+AI017,mobile_money,agent,agent_bn,রকেট অ্যাপে মার্চেন্ট পেমেন্ট অপশন থেকে বিল পরিশোধ করা যায়।
+AI018,mobile_money,agent,agent_bn,এজেন্টের কাছ থেকে ক্যাশ আউট করার আগে স্ক্রিনে প্রাপকের নাম মিলিয়ে নিন।
+AI019,mobile_money,customer,banglish,"bhai bkash e vul number e 500 taka send hoye gese, ferot pabo kivabe?"
+AI020,mobile_money,customer,banglish,nagad cash out korsi but agent bolse taka pay nai
+AI021,mobile_money,customer,banglish,"rocket e taka pathaisi, ekhono receive hoy nai keno?"
+AI022,mobile_money,customer,banglish,bkash er daily send money limit koto?
+AI023,mobile_money,customer,banglish,amar nagad wallet er balance hothat kom dekhacche
+AI024,mobile_money,customer,banglish,agent theke cash in korlam kintu SMS ashe nai
+AI025,mobile_money,customer,code_mixed,আমার bKash wallet এ cash in করছি কিন্তু balance update হয়নি।
+AI026,mobile_money,customer,code_mixed,Nagad এ send money করতে গেলে transaction failed দেখায়।
+AI027,mobile_money,customer,code_mixed,Rocket থেকে merchant payment করার সময় টাকা কেটে গেছে but payment হয়নি।
+AI028,mobile_money,customer,code_mixed,bKash এর cash out charge কত এখন?
+AI029,mobile_money,customer,code_mixed,"wrong number এ টাকা send হয়ে গেছে bKash এ, refund possible?"
+AI030,mobile_money,customer,code_mixed,Nagad account খুলতে কি NID লাগবে?
+AI031,bank_service,customer,colloquial_bn,আমার সোনালী ব্যাংকের সেভিংস অ্যাকাউন্টে কত ব্যালেন্স আছে জানতে চাই।
+AI032,bank_service,customer,colloquial_bn,"ডেবিট কার্ড হারিয়ে গেছে, নতুন কার্ডের জন্য কি শাখায় যেতে হবে?"
+AI033,bank_service,customer,colloquial_bn,গত মাসের ব্যাংক স্টেটমেন্ট ইমেইলে পাঠানো যাবে?
+AI034,bank_service,customer,colloquial_bn,হোম লোনের কিস্তি কোন তারিখে কাটবে?
+AI035,bank_service,customer,colloquial_bn,"এটিএম থেকে টাকা তুলতে গেলাম, টাকা বের হয়নি কিন্তু অ্যাকাউন্ট থেকে কেটে নিয়েছে।"
+AI036,bank_service,customer,colloquial_bn,"নতুন চেক বই লাগবে, কিভাবে আবেদন করবো?"
+AI037,bank_service,customer,colloquial_bn,আমার ডিপিএস এর মেয়াদ কবে শেষ হবে?
+AI038,bank_service,customer,colloquial_bn,ব্র্যাক ব্যাংকের কাছের শাখা কোথায় আছে?
+AI039,bank_service,customer,colloquial_bn,অ্যাকাউন্টে নমিনি পরিবর্তন করতে চাই।
+AI040,bank_service,customer,colloquial_bn,ক্রেডিট কার্ডের বিল কত টাকা বকেয়া আছে?
+AI041,bank_service,customer,colloquial_bn,ফিক্সড ডিপোজিটের সুদের হার এখন কত?
+AI042,bank_service,customer,colloquial_bn,বিদেশ থেকে পাঠানো রেমিট্যান্স আমার অ্যাকাউন্টে এসেছে কিনা দেখবেন?
+AI043,bank_service,agent,agent_bn,আপনার নতুন ডেবিট কার্ড সাত কর্মদিবসের মধ্যে শাখায় পৌঁছে যাবে।
+AI044,bank_service,agent,agent_bn,অ্যাকাউন্ট স্টেটমেন্টের জন্য ইন্টারনেট ব্যাংকিং থেকে আবেদন করতে পারেন।
+AI045,bank_service,agent,agent_bn,আপনার লোনের পরবর্তী কিস্তি আগামী মাসের পাঁচ তারিখে কাটা হবে।
+AI046,bank_service,agent,agent_bn,"চেক বইয়ের অনুরোধ গ্রহণ করা হয়েছে, শাখা থেকে সংগ্রহ করে নেবেন।"
+AI047,bank_service,agent,agent_bn,সঞ্চয়ী হিসাব খুলতে জাতীয় পরিচয়পত্র ও দুই কপি ছবি লাগবে।
+AI048,bank_service,agent,agent_bn,এটিএম থেকে টাকা না পেলে অর্থ সাধারণত কয়েক কর্মদিবসের মধ্যে অ্যাকাউন্টে ফেরত আসে।
+AI049,bank_service,customer,banglish,"amar debit card block hoye gese, notun card kivabe pabo?"
+AI050,bank_service,customer,banglish,bank statement ta email e pathano jabe?
+AI051,bank_service,customer,banglish,loan er kisti kobe katbe?
+AI052,bank_service,customer,banglish,ATM theke taka ber hoy nai kintu account theke kete nise
+AI053,bank_service,customer,banglish,nearest branch kothay?
+AI054,bank_service,customer,banglish,DPS er meyad kobe shesh hobe?
+AI055,bank_service,customer,code_mixed,আমার savings account এর balance জানতে চাই।
+AI056,bank_service,customer,code_mixed,credit card এর bill payment এর last date কবে?
+AI057,bank_service,customer,code_mixed,"ATM card টা মেশিনে আটকে গেছে, কি করবো?"
+AI058,bank_service,customer,code_mixed,cheque book এর জন্য online এ apply করা যায়?
+AI059,bank_service,customer,code_mixed,fixed deposit এর interest rate কত?
+AI060,bank_service,customer,code_mixed,internet banking এ অন্য ব্যাংকে fund transfer করতে চাই।
+AI061,telecom_sim_pack,customer,colloquial_bn,গতকাল পাঁচশো টাকা রিচার্জ করলাম কিন্তু ব্যালেন্সে যোগ হয়নি।
+AI062,telecom_sim_pack,customer,colloquial_bn,"ইন্টারনেট প্যাক কিনলাম, অথচ ডেটা কাজ করছে না।"
+AI063,telecom_sim_pack,customer,colloquial_bn,"আমার সিম হারিয়ে গেছে, একই নাম্বারে নতুন সিম তুলতে চাই।"
+AI064,telecom_sim_pack,customer,colloquial_bn,বাসায় রবির নেটওয়ার্ক একদম পাওয়া যায় না।
+AI065,telecom_sim_pack,customer,colloquial_bn,"না চাইতেই একটা সাবস্ক্রিপশন চালু হয়ে টাকা কাটছে, বন্ধ করবো কিভাবে?"
+AI066,telecom_sim_pack,customer,colloquial_bn,মিনিট প্যাকের মেয়াদ কতদিন থাকে?
+AI067,telecom_sim_pack,customer,colloquial_bn,গ্রামীণফোনের সবচেয়ে সস্তা মাসিক ইন্টারনেট প্যাক কোনটা?
+AI068,telecom_sim_pack,customer,colloquial_bn,অটো রিনিউ বন্ধ করতে চাই।
+AI069,telecom_sim_pack,customer,colloquial_bn,"ইমার্জেন্সি ব্যালেন্স নিয়েছিলাম, কত কেটে নেবে?"
+AI070,telecom_sim_pack,customer,colloquial_bn,কথা বলার মাঝে বারবার কল কেটে যাচ্ছে।
+AI071,telecom_sim_pack,customer,colloquial_bn,বাংলালিংক সিম ফোর জি তে আপগ্রেড করতে চাই।
+AI072,telecom_sim_pack,customer,colloquial_bn,আমার নাম্বার থেকে অন্য নাম্বারে ব্যালেন্স ট্রান্সফার করা যায়?
+AI073,telecom_sim_pack,agent,agent_bn,"আপনার রিচার্জ সফল হয়েছে, নতুন ব্যালেন্স এসএমএসে পাঠানো হয়েছে।"
+AI074,telecom_sim_pack,agent,agent_bn,সিম রিপ্লেসমেন্টের জন্য জাতীয় পরিচয়পত্র নিয়ে নিকটস্থ সেবা কেন্দ্রে যান।
+AI075,telecom_sim_pack,agent,agent_bn,অপ্রয়োজনীয় সাবস্ক্রিপশন বন্ধ করতে স্টপ লিখে নির্দিষ্ট নম্বরে পাঠান।
+AI076,telecom_sim_pack,agent,agent_bn,"আপনার এলাকায় নেটওয়ার্ক উন্নয়নের কাজ চলছে, শীঘ্রই সমস্যা সমাধান হবে।"
+AI077,telecom_sim_pack,agent,agent_bn,নতুন ইন্টারনেট প্যাক চালু করার আগে আগের প্যাকের মেয়াদ দেখে নিন।
+AI078,telecom_sim_pack,agent,agent_bn,আপনার প্যাকটি আগামী সাত দিন পর্যন্ত চালু থাকবে।
+AI079,telecom_sim_pack,customer,banglish,recharge korlam kintu balance e add hoy nai
+AI080,telecom_sim_pack,customer,banglish,internet pack kinsi but data kaj kortese na
+AI081,telecom_sim_pack,customer,banglish,"sim haray gese, same number e new sim chai"
+AI082,telecom_sim_pack,customer,banglish,basay robi network pai na ekdom
+AI083,telecom_sim_pack,customer,banglish,auto renew off korbo kivabe?
+AI084,telecom_sim_pack,customer,banglish,GP er sobcheye sosta monthly internet pack konta?
+AI085,telecom_sim_pack,customer,code_mixed,আমার SIM এ network signal খুব weak।
+AI086,telecom_sim_pack,customer,code_mixed,internet pack activate করার পরও data কাজ করছে না।
+AI087,telecom_sim_pack,customer,code_mixed,Robi তে auto renew off করার process কি?
+AI088,telecom_sim_pack,customer,code_mixed,recharge successful দেখাচ্ছে কিন্তু balance আসেনি।
+AI089,telecom_sim_pack,customer,code_mixed,"unwanted subscription বন্ধ করতে চাই, প্রতিদিন টাকা কাটছে।"
+AI090,telecom_sim_pack,customer,code_mixed,GP SIM টা 5G support করে কিনা জানতে চাই।
+AI091,security_otp,customer,colloquial_bn,"লগইন করতে গেলে ওটিপি আসছে না, অনেকক্ষণ ধরে অপেক্ষা করছি।"
+AI092,security_otp,customer,colloquial_bn,"আমি কোনো ওটিপি চাইনি, তবুও কোড আসলো, কেউ কি আমার অ্যাকাউন্টে ঢুকতে চাইছে?"
+AI093,security_otp,customer,colloquial_bn,"বারবার ভুল পিন দেওয়ায় অ্যাকাউন্ট লক হয়ে গেছে, খুলবো কিভাবে?"
+AI094,security_otp,customer,colloquial_bn,"পাসওয়ার্ড ভুলে গেছি, রিসেট করতে চাই।"
+AI095,security_otp,customer,colloquial_bn,"একজন ফোন করে ওটিপি চাইছিল, বলছে ব্যাংক থেকে, দেওয়া কি ঠিক?"
+AI096,security_otp,customer,colloquial_bn,আমার পিন নম্বর পরিবর্তন করতে চাই।
+AI097,security_otp,customer,colloquial_bn,"অন্য ফোন থেকে আমার অ্যাকাউন্টে লগইন করার মেসেজ এসেছে, আমি তো করিনি।"
+AI098,security_otp,customer,colloquial_bn,ওটিপির মেয়াদ কত মিনিট থাকে?
+AI099,security_otp,customer,colloquial_bn,ভেরিফিকেশন কোড দিলে বলছে কোড ভুল।
+AI100,security_otp,customer,colloquial_bn,মনে হচ্ছে আমার অ্যাকাউন্ট হ্যাক হয়েছে।
+AI101,security_otp,customer,colloquial_bn,টু-স্টেপ ভেরিফিকেশন চালু করতে চাই।
+AI102,security_otp,customer,colloquial_bn,নিবন্ধিত মোবাইল নম্বর বদলাতে চাই কারণ পুরোনো সিম আর নেই।
+AI103,security_otp,agent,agent_bn,কখনোই কারো সাথে আপনার ওটিপি বা পিন শেয়ার করবেন না।
+AI104,security_otp,agent,agent_bn,নিরাপত্তার কারণে তিনবার ভুল পিন দেওয়ায় আপনার অ্যাকাউন্ট সাময়িকভাবে বন্ধ করা হয়েছে।
+AI105,security_otp,agent,agent_bn,নতুন ওটিপি পেতে এক মিনিট অপেক্ষা করে আবার রিসেন্ড চাপুন।
+AI106,security_otp,agent,agent_bn,পরিচয় যাচাইয়ের জন্য আপনার জন্মতারিখটি নিশ্চিত করুন।
+AI107,security_otp,agent,agent_bn,পাসওয়ার্ড রিসেটের লিংক আপনার নিবন্ধিত ইমেইলে পাঠানো হয়েছে।
+AI108,security_otp,agent,agent_bn,সন্দেহজনক লগইনের কারণে আমরা আপনার সেশন বন্ধ করে দিয়েছি।
+AI109,security_otp,customer,banglish,"OTP ashtese na, login korte partesi na"
+AI110,security_otp,customer,banglish,ami kono OTP chai nai tobuo code ashlo
+AI111,security_otp,customer,banglish,vul PIN diye account lock hoye gese
+AI112,security_otp,customer,banglish,"password vule gesi, reset korbo kivabe?"
+AI113,security_otp,customer,banglish,"ekjon phone kore OTP chaitese, dibo?"
+AI114,security_otp,customer,banglish,amar account hack hoise mone hoy
+AI115,security_otp,customer,code_mixed,"OTP আসছে না, তাই login করতে পারছি না।"
+AI116,security_otp,customer,code_mixed,আমার account এ unknown device থেকে login হয়েছে।
+AI117,security_otp,customer,code_mixed,PIN reset করার process টা কি?
+AI118,security_otp,customer,code_mixed,verification code দিলে invalid দেখায়।
+AI119,security_otp,customer,code_mixed,two factor authentication কিভাবে on করবো?
+AI120,security_otp,customer,code_mixed,কেউ ফোন করে OTP চাইলে কি share করবো?
+AI121,complaint_helpline,customer,colloquial_bn,"আমি একটা অভিযোগ করতে চাই, কিভাবে করবো?"
+AI122,complaint_helpline,customer,colloquial_bn,"গত সপ্তাহে অভিযোগ দিয়েছিলাম, এখনো কোনো সমাধান পাইনি।"
+AI123,complaint_helpline,customer,colloquial_bn,কাস্টমার কেয়ারের কোনো মানুষের সাথে সরাসরি কথা বলতে চাই।
+AI124,complaint_helpline,customer,colloquial_bn,হেল্পলাইন নম্বরটা কত?
+AI125,complaint_helpline,customer,colloquial_bn,"আমার অভিযোগ নম্বর হারিয়ে ফেলেছি, আবার দেওয়া যাবে?"
+AI126,complaint_helpline,customer,colloquial_bn,"আপনাদের সার্ভিস নিয়ে আমি খুবই অসন্তুষ্ট, উপরের কর্মকর্তার কাছে অভিযোগ জানাতে চাই।"
+AI127,complaint_helpline,customer,colloquial_bn,কল সেন্টারে ফোন দিলে কেউ ধরে না।
+AI128,complaint_helpline,customer,colloquial_bn,আমার অভিযোগের বর্তমান অবস্থা জানতে চাই।
+AI129,complaint_helpline,customer,colloquial_bn,আমাকে পরে কল ব্যাক করলে ভালো হয়।
+AI130,complaint_helpline,customer,colloquial_bn,এজেন্টের খারাপ ব্যবহারের বিরুদ্ধে অভিযোগ দিতে চাই।
+AI131,complaint_helpline,customer,colloquial_bn,অভিযোগটা কি আবার নতুন করে রেজিস্টার করা যাবে?
+AI132,complaint_helpline,customer,colloquial_bn,লাইভ চ্যাটে কাস্টমার কেয়ারের সাথে কথা বলার উপায় আছে?
+AI133,complaint_helpline,agent,agent_bn,"আপনার অভিযোগটি গ্রহণ করা হয়েছে, অভিযোগ নম্বরটি সংরক্ষণ করে রাখুন।"
+AI134,complaint_helpline,agent,agent_bn,"আপনার অভিযোগ সংশ্লিষ্ট বিভাগে পাঠানো হয়েছে, তিন কর্মদিবসের মধ্যে জানানো হবে।"
+AI135,complaint_helpline,agent,agent_bn,আমাদের প্রতিনিধি আজকের মধ্যেই আপনাকে কল ব্যাক করবেন।
+AI136,complaint_helpline,agent,agent_bn,আপনি চাইলে আমি অভিযোগটি ঊর্ধ্বতন কর্মকর্তার কাছে পাঠাতে পারি।
+AI137,complaint_helpline,agent,agent_bn,চব্বিশ ঘণ্টা হেল্পলাইনে যেকোনো সময় আমাদের সাথে যোগাযোগ করতে পারেন।
+AI138,complaint_helpline,agent,agent_bn,অভিযোগের অগ্রগতি জানতে অভিযোগ নম্বরটি বলুন।
+AI139,complaint_helpline,customer,banglish,ami ekta complain korte chai
+AI140,complaint_helpline,customer,banglish,"last week complain korsilam, ekhono solve hoy nai"
+AI141,complaint_helpline,customer,banglish,customer care er manusher sathe kotha bolte chai
+AI142,complaint_helpline,customer,banglish,helpline number ta koto?
+AI143,complaint_helpline,customer,banglish,complain number harai felsi
+AI144,complaint_helpline,customer,banglish,call center e phone dile keu dhore na
+AI145,complaint_helpline,customer,code_mixed,আমার complaint এর status জানতে চাই।
+AI146,complaint_helpline,customer,code_mixed,customer care এ কোনো human agent এর সাথে কথা বলা যাবে?
+AI147,complaint_helpline,customer,code_mixed,complaint number টা আবার পাঠাতে পারবেন?
+AI148,complaint_helpline,customer,code_mixed,আমাকে একটা callback দিলে ভালো হয়।
+AI149,complaint_helpline,customer,code_mixed,service নিয়ে formal complaint করতে চাই।
+AI150,complaint_helpline,customer,code_mixed,helpline এ call দিলে শুধু waiting music বাজে।
+AI151,generic_dialogue,customer,colloquial_bn,"আসসালামু আলাইকুম, কেমন আছেন?"
+AI152,generic_dialogue,customer,colloquial_bn,"অনেক ধন্যবাদ, আপনি অনেক সাহায্য করেছেন।"
+AI153,generic_dialogue,customer,colloquial_bn,"ঠিক আছে, বুঝতে পেরেছি।"
+AI154,generic_dialogue,customer,colloquial_bn,"একটু অপেক্ষা করুন, আমি দেখে জানাচ্ছি।"
+AI155,generic_dialogue,customer,colloquial_bn,আপনি কি বাংলায় কথা বলতে পারবেন?
+AI156,generic_dialogue,customer,colloquial_bn,আমার প্রশ্নটা আসলে একটু জটিল।
+AI157,generic_dialogue,customer,colloquial_bn,"আচ্ছা, আর কিছু জানার নেই, ধন্যবাদ।"
+AI158,generic_dialogue,customer,colloquial_bn,"হ্যালো, কেউ কি আছেন?"
+AI159,generic_dialogue,customer,colloquial_bn,আপনার নামটা কি জানতে পারি?
+AI160,generic_dialogue,customer,colloquial_bn,"দুঃখিত, আপনার কথা ঠিক বুঝতে পারিনি, আবার বলবেন?"
+AI161,generic_dialogue,customer,colloquial_bn,আজকে আপনাদের অফিস কয়টা পর্যন্ত খোলা?
+AI162,generic_dialogue,customer,colloquial_bn,শুভ সকাল!
+AI163,generic_dialogue,agent,agent_bn,আমাদের সাথে যোগাযোগ করার জন্য আপনাকে ধন্যবাদ।
+AI164,generic_dialogue,agent,agent_bn,আপনাকে আর কোনোভাবে সাহায্য করতে পারি?
+AI165,generic_dialogue,agent,agent_bn,"অনুগ্রহ করে লাইনে থাকুন, আমি তথ্যটি দেখে নিচ্ছি।"
+AI166,generic_dialogue,agent,agent_bn,আপনার ধৈর্যের জন্য ধন্যবাদ।
+AI167,generic_dialogue,agent,agent_bn,আপনার দিনটি শুভ হোক।
+AI168,generic_dialogue,agent,agent_bn,"অ্যাপটি বন্ধ করে আবার চালু করে দেখুন, সমস্যা ঠিক হতে পারে।"
+AI169,generic_dialogue,customer,banglish,"assalamu alaikum, kemon achen?"
+AI170,generic_dialogue,customer,banglish,"onek dhonnobad, khub help holo"
+AI171,generic_dialogue,customer,banglish,thik ache bujhsi
+AI172,generic_dialogue,customer,banglish,"hello, keu ki achen?"
+AI173,generic_dialogue,customer,banglish,ektu wait koren please
+AI174,generic_dialogue,customer,banglish,apni ki Banglay kotha bolte parben?
+AI175,generic_dialogue,customer,code_mixed,"Thanks a lot, অনেক help হলো।"
+AI176,generic_dialogue,customer,code_mixed,"ok, বুঝতে পেরেছি।"
+AI177,generic_dialogue,customer,code_mixed,"hello, কেউ কি online এ আছেন?"
+AI178,generic_dialogue,customer,code_mixed,একটু wait করুন please।
+AI179,generic_dialogue,customer,code_mixed,"sorry, আপনার কথাটা বুঝিনি, আবার বলবেন?"
+AI180,generic_dialogue,customer,code_mixed,"have a nice day, আবার কথা হবে।"

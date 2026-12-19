@@ -1,0 +1,17 @@
+﻿sentence_id,sentence,owner,label_owner,neighbour,label_neighbour,final_label,reason,confidence
+S0914,আপনার নিবন্ধিত মোবাইল নম্বরের শেষ কয়েকটি অঙ্ক কি পাঁচ তিন এক সাত নয়?,2,security_otp,1,telecom_sim_pack,security_otp,Verifies registered mobile number digits,High
+S0919,আপনার নিবন্ধিত মোবাইল নম্বরের শেষ কয়েকটি অঙ্ক কি শূন্য দুই দুই তিন সাত?,2,security_otp,1,telecom_sim_pack,security_otp,Verifies registered mobile number digits,High
+S0923,"জানানোর জন্য ধন্যবাদ, আপনি কি এসএমএস থেকে আমাদের সাথে যোগাযোগ করছেন?",2,complaint_helpline,1,generic_dialogue,complaint_helpline,Asks about contacting support through SMS,High
+S0938,"দুঃখিত, ভুল নম্বরে টাকা গেলে দ্রুত যোগাযোগ করলে সমাধানের সুযোগ বেশি থাকে।",2,mobile_money,1,generic_dialogue,mobile_money,Discusses money sent to a wrong number,High
+S0943,"বুঝতে পারছি, আপনি কি ই মেইল থেকে আমাদের সাথে যোগাযোগ করছেন?",2,complaint_helpline,1,generic_dialogue,complaint_helpline,Asks about contacting support through email,High
+S0949,"ধন্যবাদ, কাস্টমার কেয়ার কখনো পিন, পাসওয়ার্ড, বা ওটিপি জানতে চায় না।",2,security_otp,1,complaint_helpline,security_otp,"Warns against sharing PIN, password or OTP",High
+S0951,"বুঝতে পারছি, আপনি কি অ্যাপ থেকে আমাদের সাথে যোগাযোগ করছেন?",2,complaint_helpline,1,generic_dialogue,complaint_helpline,Asks about contacting support through an app,High
+S0952,আপনার নিবন্ধিত মোবাইল নম্বরের শেষ কয়েকটি অঙ্ক কি দুই সাত চার ছয়?,2,security_otp,1,telecom_sim_pack,security_otp,Verifies registered mobile number digits,High
+S0961,"বুঝতে পারছি, আপনি কি লাইভ চ্যাট থেকে আমাদের সাথে যোগাযোগ করছেন?",2,complaint_helpline,1,generic_dialogue,complaint_helpline,Asks about contacting support through live chat,High
+S1790,"ঠিক আছে, আপনি কি মার্চেন্ট পয়েন্ট থেকে আমাদের সাথে যোগাযোগ করছেন?",3,mobile_money,2,complaint_helpline,complaint_helpline,Asks about contacting support through a merchant point,Medium
+S1852,"বুঝতে পারছি, আপনার রেজিস্ট্রেশন তথ্য অসম্পূর্ণ থাকলে কিছু সেবা বন্ধ থাকতে পারে।",3,generic_dialogue,2,telecom_sim_pack,generic_dialogue,Registration issue without a specific service identified,Medium
+S0019,"দুঃখিত, আপনি কি এসএমএস থেকে আমাদের সাথে যোগাযোগ করছেন?",1,generic_dialogue,3,telecom_sim_pack,complaint_helpline,Asks about contacting support through SMS,High
+S0033,আপনার গ্রামীণফোন অনুরোধ গ্রহণ করা হয়েছে।,1,generic_dialogue,3,telecom_sim_pack,generic_dialogue,Operator mentioned but request type is unspecified,Medium
+S0048,"আপনার তথ্যের জন্য ধন্যবাদ, আপনার কলব্যাক অনুরোধ নথিভুক্ত হয়েছে।",1,complaint_helpline,3,generic_dialogue,complaint_helpline,Confirms callback request registration,High
+S0062,"চিন্তা করবেন না, আপনি কি ব্যালেন্স কেটে যাওয়ার এসএমএস পেয়েছেন?",1,telecom_sim_pack,3,mobile_money,generic_dialogue,Balance deduction mentioned without identifying balance type,Medium
+S0067,"ধন্যবাদ, এজেন্ট নম্বরটি নিশ্চিত করতে চাইলে রসিদে থাকা নম্বর মিলিয়ে দেখুন।",1,generic_dialogue,3,mobile_money,mobile_money,Agent number and receipt suggest transaction verification,Medium

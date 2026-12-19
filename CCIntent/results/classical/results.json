@@ -1,0 +1,235 @@
+{
+  "sklearn": "1.6.1",
+  "split": "split_v2",
+  "split_seed": 9,
+  "split_sizes": {
+    "train": 1878,
+    "test": 406,
+    "validation": 398
+  },
+  "selected_config": [
+    "A",
+    "char_wb 2-5",
+    "LinearSVM",
+    "0.5",
+    "balanced"
+  ],
+  "test": {
+    "Selected model (train only), frozen split": {
+      "accuracy": 90.39,
+      "macro_P": 89.97,
+      "macro_R": 91.02,
+      "macro_F1": 90.23,
+      "macro_F1 95% CI": "[86.7, 93.0]"
+    },
+    "Runner-up family (train only)": {
+      "accuracy": 88.92,
+      "macro_P": 88.31,
+      "macro_R": 89.38,
+      "macro_F1": 88.27,
+      "macro_F1 95% CI": "[84.6, 91.4]"
+    },
+    "BoW baseline config BoW+LR C=5 (train only)": {
+      "accuracy": 72.91,
+      "macro_P": 73.49,
+      "macro_R": 75.19,
+      "macro_F1": 71.82,
+      "macro_F1 95% CI": "[67.2, 75.7]"
+    },
+    "Selected model refit on train+val (secondary)": {
+      "accuracy": 93.1,
+      "macro_P": 91.85,
+      "macro_R": 93.3,
+      "macro_F1": 92.35,
+      "macro_F1 95% CI": "[89.2, 95.0]"
+    },
+    "BoW baseline config on v1 split (leaky, train only)": {
+      "accuracy": 94.22,
+      "macro_P": 93.78,
+      "macro_R": 94.22,
+      "macro_F1": 93.97,
+      "macro_F1 95% CI": "[91.5, 96.2]"
+    },
+    "Selected model on v1 split (leaky, train only)": {
+      "accuracy": 94.22,
+      "macro_P": 93.51,
+      "macro_R": 93.97,
+      "macro_F1": 93.72,
+      "macro_F1 95% CI": "[91.1, 96.0]"
+    }
+  },
+  "repeated_grouped_cv": [
+    {
+      "grouping": "Random (stratified)",
+      "model": "Selected",
+      "macro-F1 mean": 94.14,
+      "std": 0.95,
+      "min": 92.41,
+      "max": 95.88,
+      "% folds >= frozen-split 90.23": 100
+    },
+    {
+      "grouping": "Random (stratified)",
+      "model": "Runner-up",
+      "macro-F1 mean": 93.98,
+      "std": 0.92,
+      "min": 92.38,
+      "max": 96.05,
+      "% folds >= frozen-split 90.23": 100
+    },
+    {
+      "grouping": "Random (stratified)",
+      "model": "BoW baseline",
+      "macro-F1 mean": 93.55,
+      "std": 1.14,
+      "min": 91.15,
+      "max": 95.53,
+      "% folds >= frozen-split 90.23": 100
+    },
+    {
+      "grouping": "v1: doc + exact template",
+      "model": "Selected",
+      "macro-F1 mean": 93.7,
+      "std": 1.25,
+      "min": 90.89,
+      "max": 95.98,
+      "% folds >= frozen-split 90.23": 100
+    },
+    {
+      "grouping": "v1: doc + exact template",
+      "model": "Runner-up",
+      "macro-F1 mean": 93.5,
+      "std": 1.5,
+      "min": 88.93,
+      "max": 96.48,
+      "% folds >= frozen-split 90.23": 96
+    },
+    {
+      "grouping": "v1: doc + exact template",
+      "model": "BoW baseline",
+      "macro-F1 mean": 93.25,
+      "std": 1.64,
+      "min": 88.85,
+      "max": 96.52,
+      "% folds >= frozen-split 90.23": 96
+    },
+    {
+      "grouping": "v2: doc + core template",
+      "model": "Selected",
+      "macro-F1 mean": 82.8,
+      "std": 6.99,
+      "min": 67.02,
+      "max": 93.02,
+      "% folds >= frozen-split 90.23": 16
+    },
+    {
+      "grouping": "v2: doc + core template",
+      "model": "Runner-up",
+      "macro-F1 mean": 80.89,
+      "std": 6.33,
+      "min": 66.05,
+      "max": 91.44,
+      "% folds >= frozen-split 90.23": 4
+    },
+    {
+      "grouping": "v2: doc + core template",
+      "model": "BoW baseline",
+      "macro-F1 mean": 76.15,
+      "std": 5.07,
+      "min": 65.07,
+      "max": 84.07,
+      "% folds >= frozen-split 90.23": 0
+    },
+    {
+      "grouping": "v3: doc + slot template",
+      "model": "Selected",
+      "macro-F1 mean": 78.75,
+      "std": 6.86,
+      "min": 65.09,
+      "max": 96.13,
+      "% folds >= frozen-split 90.23": 4
+    },
+    {
+      "grouping": "v3: doc + slot template",
+      "model": "Runner-up",
+      "macro-F1 mean": 76.56,
+      "std": 7.1,
+      "min": 63.26,
+      "max": 94.5,
+      "% folds >= frozen-split 90.23": 4
+    },
+    {
+      "grouping": "v3: doc + slot template",
+      "model": "BoW baseline",
+      "macro-F1 mean": 71.05,
+      "std": 7.2,
+      "min": 60.08,
+      "max": 88.73,
+      "% folds >= frozen-split 90.23": 0
+    }
+  ],
+  "cv_paired_tests": [
+    {
+      "grouping": "v2: doc + core template",
+      "comparison": "Selected - BoW baseline",
+      "mean diff": 6.65,
+      "wins": "25/25",
+      "corrected p": 0.0504
+    },
+    {
+      "grouping": "v2: doc + core template",
+      "comparison": "Selected - Runner-up",
+      "mean diff": 1.91,
+      "wins": "20/25",
+      "corrected p": 0.1584
+    },
+    {
+      "grouping": "v3: doc + slot template",
+      "comparison": "Selected - BoW baseline",
+      "mean diff": 7.71,
+      "wins": "24/25",
+      "corrected p": 0.0206
+    },
+    {
+      "grouping": "v3: doc + slot template",
+      "comparison": "Selected - Runner-up",
+      "mean diff": 2.19,
+      "wins": "24/25",
+      "corrected p": 0.0645
+    }
+  ],
+  "test_reliability": [
+    {
+      "model": "Selected model",
+      "macro-F1": 90.23,
+      "sentence-bootstrap 95% CI": "[86.7, 93.0]",
+      "group-bootstrap 95% CI": "[72.8, 96.1]"
+    },
+    {
+      "model": "Runner-up family",
+      "macro-F1": 88.27,
+      "sentence-bootstrap 95% CI": "[84.6, 91.4]",
+      "group-bootstrap 95% CI": "[70.6, 94.4]"
+    },
+    {
+      "model": "BoW baseline config",
+      "macro-F1": 71.82,
+      "sentence-bootstrap 95% CI": "[67.2, 75.7]",
+      "group-bootstrap 95% CI": "[63.4, 78.6]"
+    }
+  ],
+  "slot_leakage": {
+    "v1 split": {
+      "test": 398,
+      "test sharing a v2 core template with train": 353,
+      "test sharing a v3 slot template with train": 380,
+      "validation sharing a v3 slot template with train": 394
+    },
+    "v2 frozen split": {
+      "test": 406,
+      "test sharing a v2 core template with train": 0,
+      "test sharing a v3 slot template with train": 120,
+      "validation sharing a v3 slot template with train": 155
+    }
+  }
+}

@@ -1,0 +1,5 @@
+﻿grouping,comparison,mean diff,wins,corrected p
+v2: doc + core template,Selected - BoW baseline,6.65,25/25,0.0504
+v2: doc + core template,Selected - Runner-up,1.91,20/25,0.1584
+v3: doc + slot template,Selected - BoW baseline,7.71,24/25,0.0206
+v3: doc + slot template,Selected - Runner-up,2.19,24/25,0.0645

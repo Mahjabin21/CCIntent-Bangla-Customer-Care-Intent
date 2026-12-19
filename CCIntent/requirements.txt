@@ -1,0 +1,18 @@
+# Classical models and analysis
+pandas
+numpy
+scikit-learn==1.6.1
+scipy
+gensim
+matplotlib
+jupyter
+# Transformers (GPU recommended)
+torch
+transformers==5.25.0
+peft
+datasets
+accelerate
+git+https://github.com/csebuetnlp/normalizer   # BanglaBERT normaliser
+# Prototype
+gradio
+huggingface_hub
